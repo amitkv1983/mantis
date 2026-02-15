@@ -1,8 +1,16 @@
 .DS_Store
 node_modules/
 __pycache__/
+*.pyc
 .env
 .env.local
 .vscode/
 *.log
 .DS_Store
+data/manuals/*
+!data/manuals/.gitkeep
+data/extracted/*
+!data/extracted/.gitkeep
+data/chroma/*
+!data/chroma/.gitkeep
+data/meta/manuals.json

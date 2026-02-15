@@ -1,0 +1,27 @@
+app:
+  name: MANTIS
+  data_dir: ./data
+  manuals_dir: ./data/manuals
+  extracted_dir: ./data/extracted
+  chroma_dir: ./data/chroma
+  meta_dir: ./data/meta
+providers:
+  embeddings:
+    provider: ollama
+    model: nomic-embed-text
+    base_url: http://localhost:11434
+    batch_size: 32
+  chat:
+    provider: ollama
+    model: qwen2.5:7b-instruct
+    base_url: http://localhost:11434
+vector_store:
+  provider: chroma
+  collection_name: mantis_chunks
+retrieval:
+  semantic_weight: 0.55
+  lexical_weight: 0.45
+  semantic_top_n: 8
+  lexical_top_n: 8
+  default_top_k: 5
+  strong_match_threshold: 0.45
