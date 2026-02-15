@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+__pycache__/
+.env
+.env.local
+.vscode/
+*.log
+.DS_Store
